@@ -2,6 +2,8 @@
 
 A comprehensive analysis and visualization toolkit for exploring the relationship between coffee consumption and health metrics using a synthetic dataset of 10,000 participants.
 
+Link to the work pdf file https://drive.google.com/file/d/1VSCw1sVf3cu2_BVrhZdm8hrTOjbqHM7y/view?usp=sharing
+
 ## 📊 Dataset Overview
 
 The `synthetic_coffee_health_10000.csv` dataset contains detailed information about coffee consumption habits and health metrics across diverse demographics. This synthetic dataset was created to explore potential relationships between caffeine intake and various health indicators.
